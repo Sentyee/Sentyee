@@ -1,4 +1,4 @@
-# Víctor Suárez Ramos
+# Víctor Suárez
 
 ## Technologies
 ### Frontend
